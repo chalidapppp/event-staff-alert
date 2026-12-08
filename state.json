@@ -5,7 +5,6 @@
   "theconcert.com": 0
  },
  "first_seen": {
-  "bitec:46860": "2026-11-02",
   "bitec:47042": "2026-11-02",
   "bitec:48123": "2026-11-06",
   "bitec:48129": "2026-11-09",
@@ -24,7 +23,6 @@
   "qsncc:happy-busday-1--2--3": "2026-11-23",
   "qsncc:moc-expo-2026": "2026-11-23",
   "qsncc:mongsang-talk-show": "2026-12-02",
-  "qsncc:one-nt-one-ai": "2026-11-23",
   "qsncc:pp-krit-between-my-lips-concert-presented-by-cp": "2026-11-30",
   "qsncc:seoul-food-in-bangkok-2026": "2026-11-23",
   "qsncc:thailand-coffee-fest-year-end-2026": "2026-12-01",
@@ -35,7 +33,6 @@
   "qsncc:titf32": "2026-12-07",
   "theconcert:5094": "2026-11-19",
   "theconcert:5101": "2026-11-19",
-  "theconcert:5153": "2026-11-19",
   "theconcert:5178": "2026-11-19",
   "theconcert:5180": "2026-11-19",
   "theconcert:5181": "2026-11-19",
@@ -44,7 +41,6 @@
   "theconcert:5185": "2026-11-19"
  },
  "reminded": [
-  "bitec:46860",
   "bitec:47042",
   "bitec:48140",
   "bitec:48256",
@@ -58,19 +54,17 @@
   "qsncc:eternal-happiness-2026",
   "qsncc:happy-busday-1--2--3",
   "qsncc:moc-expo-2026",
-  "qsncc:one-nt-one-ai",
   "qsncc:seoul-food-in-bangkok-2026",
   "qsncc:thailand-halal-assembly-2026",
   "qsncc:thaiwatsadu-x-bnb-home-grand-sale-2026",
   "theconcert:5101",
-  "theconcert:5153",
+  "theconcert:5180",
   "theconcert:5181",
   "theconcert:5182",
   "theconcert:5183",
   "theconcert:5185"
  ],
  "seen": {
-  "bitec:46860": "2026-11-30",
   "bitec:47042": "2026-12-06",
   "bitec:48123": "2026-12-13",
   "bitec:48129": "2026-12-13",
@@ -89,7 +83,6 @@
   "qsncc:happy-busday-1--2--3": "2026-12-06",
   "qsncc:moc-expo-2026": "2026-12-05",
   "qsncc:mongsang-talk-show": "2026-12-19",
-  "qsncc:one-nt-one-ai": "2026-11-30",
   "qsncc:pp-krit-between-my-lips-concert-presented-by-cp": "2026-12-20",
   "qsncc:seoul-food-in-bangkok-2026": "2026-12-04",
   "qsncc:thailand-coffee-fest-year-end-2026": "2026-12-27",
@@ -100,7 +93,6 @@
   "qsncc:titf32": "2027-01-24",
   "theconcert:5094": "2026-12-20",
   "theconcert:5101": "2026-12-06",
-  "theconcert:5153": "2026-11-30",
   "theconcert:5178": "2026-12-19",
   "theconcert:5180": "2026-12-18",
   "theconcert:5181": "2026-12-16",
