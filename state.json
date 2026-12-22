@@ -30,7 +30,10 @@
   "theconcert:5251": "2026-12-16",
   "theconcert:5252": "2026-12-16",
   "theconcert:5253": "2026-12-16",
-  "theconcert:5254": "2026-12-16"
+  "theconcert:5254": "2026-12-16",
+  "theconcert:5267": "2026-12-22",
+  "theconcert:5268": "2026-12-22",
+  "theconcert:5269": "2026-12-22"
  },
  "reminded": [
   "bitec:48347",
@@ -74,6 +77,9 @@
   "theconcert:5251": "2027-02-08",
   "theconcert:5252": "2027-02-07",
   "theconcert:5253": "2027-01-31",
-  "theconcert:5254": "2027-02-01"
+  "theconcert:5254": "2027-02-01",
+  "theconcert:5267": "2027-01-23",
+  "theconcert:5268": "2027-02-06",
+  "theconcert:5269": "2027-01-23"
  }
 }
